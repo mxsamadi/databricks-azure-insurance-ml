@@ -125,6 +125,29 @@ databricks-azure-insurance-ml/
 └── README.md
 ```
 
+## Project Screenshots
+
+### 1. Databricks — Spark SQL Analysis
+
+![Databricks Analysis](screenshots/01_databricks_analysis.png)
+
+### 2. Azure ML — Completed Training Job
+
+![Azure ML Training](screenshots/02_azure_ml_training.png)
+
+### 3. MLflow — Logistic Regression Performance
+
+![Logistic Regression](screenshots/03_logistic_regression_metrics.png)
+
+### 4. MLflow — XGBoost Performance
+
+![XGBoost](screenshots/04_xgboost_metrics.png)
+
+### 5. Azure ML — Registered Champion Model
+
+![Model Registration](screenshots/05_registered_model.png)
+
+
 ## Limitations and Future Enhancements
 
 - Replace synthetic data with real-world insurance data.
